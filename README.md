@@ -1,117 +1,86 @@
 <div align="center">
-  <h1>Hello! I am Frederico Pedrosa, PhD 👋</h1>
+  <h1>Frederico Gonçalves Pedrosa, PhD</h1>
   <p>
-    Assistant Professor at UFMG | Music Therapy, Psychometrics & Data Science Researcher <br/>
-    Passionate about leveraging statistics and AI to understand and improve mental health.
+    <strong>Adjunct Professor at UFMG · CNPq Technological Development Fellow (DT-C)</strong><br/>
+    Computational Psychometrics · Explainable AI · Music Therapy · Affective Neuroscience
   </p>
   <p>
-    <a href="https://drive.google.com/file/d/1RJugJ21dX_go5rRnMJ44Clc7aWYxbYi3/view?usp=sharing" target="_blank"><img src="https://img.shields.io/badge/CV-View-blue?style=for-the-badge&logo=read-the-docs" alt="[CV](https://drive.google.com/file/d/1RJugJ21dX_go5rRnMJ44Clc7aWYxbYi3/view?usp=sharing)"/></a>
-    <a href="mailto:frederico.musicoterapia@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-darkblue?style=for-the-badge&logo=gmail" alt="Email"/></a>
-    <!-- Adicione outros links/badges relevantes aqui, como LinkedIn, ResearchGate, ORCID -->
+    <a href="http://lattes.cnpq.br/9227138663195042" target="_blank"><img src="https://img.shields.io/badge/Lattes_CV-1B365D?style=for-the-badge&logo=academia&logoColor=white" alt="Lattes CV"/></a>
+    <a href="https://orcid.org/0000-0002-0682-0734" target="_blank"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"/></a>
+    <a href="https://scholar.google.com/citations?hl=pt-BR&user=NDIfDcAAAAAJ" target="_blank"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Google Scholar"/></a>
+    <a href="https://www.linkedin.com/in/frederico-pedrosa-77997245/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+    <a href="https://www.researchgate.net/profile/Frederico-Pedrosa" target="_blank"><img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate"/></a>
+    <a href="mailto:fredericopedrosa@ufmg.br"><img src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   </p>
 </div>
 
 ---
 
-## 🎸🔬 About Me
+## About Me
 
-I am an Assistant Professor at the Federal University of Minas Gerais (UFMG), Brazil, with a PhD in Music. My academic and professional journey integrates **Music**, **Music Therapy**, **Mental Health**, and **Psychometrics** with a focus on developing and validating assessment tools and other strategies to measure outcomes in music and health. Since 2020, my work has increasingly incorporated **Data Analysis**, **Statistics**, and **Artificial Intelligence (AI)**, including NLP and machine learning applications.
+I am an Adjunct Professor at the **Federal University of Minas Gerais (UFMG)**, Brazil, faculty member in the Graduate Programs in **Music** and **Neuroscience**, Postdoctoral Researcher integrating **Neuroscience, Psychometrics, and AI**, and a **CNPq Technological Development and Innovative Extension Fellow (DT-C)**. I coordinate the Research Support Center (**NAPq**) at the UFMG School of Music, serve as Vice-Leader of **CEGeME-CNPq** (*Center for Studies in Musical Gesture and Expression*), and collaborate with **MOSAIC/UFMG** (*Music Oriented Systems and AI for Creativity*) and **NEPIM-CNPq**.
 
-I lead research initiatives aimed at measuring the impact of music therapy interventions and collaborate with the Music Oriented Systems and Artificial Intelligence and Creativity group (MOSAIC/UFMG). 
-My core interest lies in using robust quantitative methods and computational tools to advance our understanding and application of therapeutic interventions.
-
----
-
-## 🚀 Featured Repositories & Projects
-
-Here are a few highlights from my GitHub:
-
-*   📊 **[DASS-21 Analysis: Psychometric Properties and Anxiety Predictors](https://github.com/FredPedrosa/DASS_21)** <!-- Substitua pelo link real se for diferente -->
-    *   Comprehensive psychometric evaluation (CFA, Reliability, Network Analysis) and predictor identification for the DASS-21 in a Brazilian undergraduate sample. Includes detailed R Markdown analysis.
-
-*   🎵 **[Multimodal Song Circumplex Analysis (song_sent_scores)](https://github.com/FredPedrosa/song_sent_scores)**
-    *   R and Python functions for multimodal analysis of songs on the circumplex model of affect, integrating acoustic features and lyrical sentiment. Applications in music therapy and affective computing.
-
-*   🕸️ **[Semantic Network Analysis for Content Validity (SNA)](https://github.com/FredPedrosa/SNA)**
-    *   Leveraging Semantic Network Analysis (SNA) with R and Python for robust content validity assessment of psychometric instruments. Includes scripts for text processing, network construction, and centrality analysis.
-
-*   📄 **[MTDQ Scale Development & Validation (dissertation_data_analyses)](https://github.com/FredPedrosa/dissertation_data_analyses)**
-    *   Data analysis scripts (R Markdown) detailing the development and validation of the Assessment Scale for Group Music Therapy in Substance Use Disorders (MTDQ), including CFA, reliability, and item analysis.
-
-*   ✨ **Shiny Apps for Psychometric Measurement:**
-    *   **Reliable Change Index (RCI) Estimator:**
-        *   Calculates the RCI to assess the clinical significance of change in individual scores.
-        *   App (PT): [https://fredpedrosa.shinyapps.io/rci_app/](https://fredpedrosa.shinyapps.io/rci_app/)
-        *   App (EN): [https://fredpedrosa.shinyapps.io/jt_pt/](https://fredpedrosa.shinyapps.io/jt_pt/)
-    *   **Individual Trajectory Estimation (4PL & Harmonic Linear Model):**
-        *   Models individual change trajectories using advanced psychometric models.
-        *   App (PT): [https://fredpedrosa.shinyapps.io/app_pt/](https://fredpedrosa.shinyapps.io/app_pt/)
-        *   App (EN): [https://fredpedrosa.shinyapps.io/estit/](https://fredpedrosa.shinyapps.io/estit/)
-    *   **Crawford's t-test & Bayesian Test Estimator:**
-        *   Estimates Crawford's modified t-test for comparing an individual's score to a small normative sample.
-        *   App: [https://vmsfue-frederico-pedrosa.shinyapps.io/t_crawford/](https://vmsfue-frederico-pedrosa.shinyapps.io/t_crawford/)
+My work builds **open-source, explainable, and privacy-preserving (offline/LGPD-compliant) Computational Psychometrics and AI tools** to bridge subjective clinical care and measurable scientific evidence in **mental health, music therapy, and affective computing**. Beyond academia, I am a Brazilian roots musician (viola caipira and double bass).
 
 ---
 
-## 🛠️ Technical Skills & Expertise
+## Registered Software & Core Research Ecosystem
 
-*   **Programming & Software:**
-    *   **R Language:** Advanced (Data Wrangling, Statistical Modeling, Visualization, Function Development, Shiny Apps)
-    *   Python: (Intermediate, for AI/ML projects)
-    *   RStudio, GitHub, LaTeX, JASP, SPSS
-*   **Statistical & Psychometric Methods:**
-    *   Development & Validation of Psychometric Scales
-    *   Confirmatory Factor Analysis (CFA) & Structural Equation Modeling (SEM)
-    *   Network Psychometric Analysis
-    *   Reliability Analysis (Classical & Modern)
-    *   Bivariate & Multivariate Analyses
-    *   Nonparametric Tests
-    *   Mediation & Moderation Analysis
-    *   Item Response Theory (IRT) 
-    *   Longitudinal Data Analysis / Trajectory Modeling
-*   **Artificial Intelligence & Data Science:**
-    *   Text Mining
-    *   Machine Learning
-    *   Music Information Retrivel
-    *   Computational Intelligence (Ongoing Specialization at UFV)
-*   **Research Methods:**
-    *   Quantitative Data Analysis
-    *   Thematic Analysis
-    *   Academic Writing & Peer-Reviewed Publications
-    *   Ethnographical Research
+### Generative Psychometrics & Explainable AI
+* **[BackTranslationLLM](https://github.com/FredPedrosa/backtranslationllm)** — *Registered Software (INPI #512026000188-9) · Published in BRJMT (2026)*  
+  Multi-agent AI architecture for cross-cultural translation, back-translation, and content validity assessment (CVC) of psychometric scales, combining LLM judges with human expert curation. *1st Place — Lia Rejane Barcellos Research Award (2025).*
+* **[Gen-CFA / Generative Psychometrics](https://github.com/FredPedrosa/Generative_Pyschometrics)** — *In silico Psychometric Calibration & XAI*  
+  Siamese vector-interaction modeling (Absolute Difference + Hadamard Product) and explainable models (Elastic Net, Conditional Inference Trees) to predict human item covariation and run Generative Confirmatory Factor Analysis before large-scale data collection.
+* **[SNA — Semantic Network Analysis](https://github.com/FredPedrosa/SNA)** — *R & Python*  
+  Network psychometrics (UVA, EGA, bootEGA) over contextual embeddings for pre-empirical content and dimensional validation. Already adopted in external graduate and undergraduate scale-development projects (e.g., IMUSIC/UFG, VOIAS-1/UFMG).
+* **[SERATS *in silico* Validation](https://github.com/FredPedrosa/SERATS)**  
+  Psychometric purification and bilingual *in silico* validation (Pseudo-CFA, pseudo-intercepts, network stability) of the Self-Expression and Emotion Regulation in Art Therapy Scale (SERATS-5).
+
+### Clinical Multimodal AI, Affective Computing & Biosignals
+* **[Musicoterap.IA](https://github.com/FredPedrosa/Musicoterap.IA)** — *Multimodal Clinical Decision Support (Audio + Computer Vision)*  
+  Local GPU-based framework combining acoustic Foundation Models (MERT/CLAP), Pose Estimation, and Explainable AI to measure clinical musical engagement in autism and mental health under strict LGPD compliance.
+* **[song_sent_scores](https://github.com/FredPedrosa/song_sent_scores)** — *Registered Software (INPI #512026000184-6) · CDCC @ ICCC'25*  
+  R and Python package for multimodal dynamic emotion charting in songs, integrating acoustic features and lyrical sentiment.
+* **[Intensity_DT](https://github.com/FredPedrosa/Intensity_DT)** — *Hierarchical Structure of Musical Affect (ALMA & Psychophysiology)*  
+  Psychometric, NLP (including offline MPNet benchmarks), multilevel modeling, and multiverse analyses supporting *Intensity* as a primary affective dimension, paired with electrodermal activity (EDA) synchronized via [ComPasso v3.0](https://github.com/BrunnoFe/ComPasso/releases/tag/v2026.3.0).
+
+### Psychometric Validation & Longitudinal Modeling
+* **[MTDQ Scale Validation](https://github.com/FredPedrosa/dissertation_data_analyses)** — Development and validation of the first psychometric scale for Group Music Therapy in Substance Use Disorders (CFA, reliability, IRT).
+* **[HarmonicLinearModel](https://github.com/FredPedrosa/HarmonicLinearModel)** — R syntax for modeling and plotting individual therapeutic trajectories via harmonic linear models.
+* **[DASS-21 Psychometric Analysis](https://github.com/FredPedrosa/DASS_21)** — CFA, network analysis, and anxiety predictors in a Brazilian sample.
 
 ---
 
-## 💡 Research Interests
+## Interactive Shiny Apps for Clinical Measurement
 
-*   Music and Health
-*   Psychometrics & Psychological Assessment
-*   Artificial Intelligence 
-*   Statistical Modeling in R
-*   Mental Health 
-*   Brazilian Musical Culture
-
----
-<!-- Opcional: GitHub Stats -->
-<!--
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=FredPedrosa&show_icons=true&theme=dracula&hide_border=true&count_private=true" alt="FredPedrosa's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FredPedrosa&layout=compact&theme=dracula&hide_border=true" alt="Top Languages" />
-</p>
--->
----
-
-## 📫 Connect with Me
-
-*   **Email:** `fredericopedrosa@ufmg.br` | `frederico.musicoterapia@gmail.com`
-*   [**Lattes CV**](http://lattes.cnpq.br/9227138663195042)
-*   [**LinkedIn**](https://www.linkedin.com/in/frederico-pedrosa-77997245/)
-*   [**ResearchGate**](https://www.researchgate.net/profile/Frederico-Pedrosa)
-*   [**ORCID:**](https://orcid.org/0000-0002-0682-0734)
-*   [**Google Scholar**](https://scholar.google.com.br/citations?hl=pt-BR&user=NDIfDcAAAAAJ)
+| Tool | Purpose | Access |
+| :--- | :--- | :--- |
+| **Reliable Change Index (RCI)** | Clinical significance of individual score change | [PT](https://fredpedrosa.shinyapps.io/rci_app/) · [EN](https://fredpedrosa.shinyapps.io/jt_pt/) |
+| **Individual Trajectory Estimator** | 4PL & Harmonic Linear Modeling for clinical trajectories | [PT](https://fredpedrosa.shinyapps.io/app_pt/) · [EN](https://fredpedrosa.shinyapps.io/estit/) |
+| **Crawford's & Bayesian t-test** | Single-case comparison against small normative samples | [App](https://vmsfue-frederico-pedrosa.shinyapps.io/t_crawford/) |
 
 ---
 
-<p align="center">
-  <em>Dedicated to advancing mental health through rigorous research and innovative data-driven approaches.</em>
-</p>
+## Selected Recognition & Academic Impact
+
+* **1st Place — Oral Communication**, *Encontro Mineiro de Avaliação Psicológica* (2026)
+* **CNPq DT-C Fellowship** (*Technological Development & Innovative Extension*, 2026–2029)
+* **1st Place — Lia Rejane Mendes Barcellos Research Award** (2024 & 2025)
+* **1st & 2nd Place — Cybelle Maria Veiga Loureiro Award** (2024 & 2025)
+* **International AI & Computational Creativity Venues:** *NeurIPS* (2025), *ICCC* (2025, 2026)
+* **2 Registered Software Assets (INPI)** with open-source licensing (`BackTranslationLLM`, `song_sent_scores`)
+
+---
+
+## Technical Stack & Methods
+
+* **Languages & Tools:** R (Advanced — `lavaan`, `EGAnet`, `seminr`, `caret`, `partykit`, `lmerTest`, `eRm`, Shiny), Python (LLMs, Embeddings, ML/DL, NeuroKit2, Manim), Git/GitHub, Docker, LaTeX.
+* **Psychometrics & Statistics:** Scale Construction & Cross-Cultural Adaptation, CFA / MCFA, SEM & PLS-SEM, Network Psychometrics (UVA, EGA, hierEGA), IRT, Linear Mixed Models, Multiverse Analysis, Single-Case Trajectories.
+* **AI & Multimodal Signal Processing:** Generative Psychometrics (*in silico* validation), Multi-Agent LLM Workflows, Explainable AI (`ctree`, Elastic Net), Music Information Retrieval (MIR), Foundation Models (MERT, CLAP), Biosignals (EDA).
+
+---
+
+## Contact
+
+* **Institutional Email:** `fredericopedrosa@ufmg.br`
+* **Personal Email:** `frederico.musicoterapia@gmail.com`
