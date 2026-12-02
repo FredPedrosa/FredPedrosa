@@ -18,7 +18,7 @@
 
 ## About Me
 
-I am an Adjunct Professor at the **Federal University of Minas Gerais (UFMG)**, Brazil, faculty member in the Graduate Programs in **Music** and **Neuroscience**, Postdoctoral Researcher integrating **Neuroscience, Psychometrics, and AI**, and a **CNPq Technological Development and Innovative Extension Fellow (DT-C)**. I coordinate the Research Support Center (**NAPq**) at the UFMG School of Music, serve as Vice-Leader of **CEGeME-CNPq** (*Center for Studies in Musical Gesture and Expression*), and collaborate with **MOSAIC/UFMG** (*Music Oriented Systems and AI for Creativity*) and **NEPIM-CNPq**.
+I am an Adjunct Professor at the **Federal University of Minas Gerais (UFMG)**, Brazil, faculty member in the Graduate Programs in **Music** and **Neuroscience**, Postdoctoral Researcher integrating **Neuroscience, Psychometrics, and AI**, and a **CNPq Technological Development and Innovative Extension Fellow (DT-C)**. I coordinate the Research Support Center (**NAPq**) at the UFMG School of Music, serve as Vice-Leader of **CEGeME-CNPq** (*Center for Studies in Musical Gesture and Expression*), and collaborate with **MOSAIC/UFMG** ([*Music Oriented Systems and AI for Creativity*](https://mosaic-ufmg.github.io/)) and **NEPIM-CNPq**.
 
 My work builds **open-source, explainable, and privacy-preserving (offline/LGPD-compliant) Computational Psychometrics and AI tools** to bridge subjective clinical care and measurable scientific evidence in **mental health, music therapy, and affective computing**. Beyond academia, I am a Brazilian roots musician (viola caipira and double bass).
 
